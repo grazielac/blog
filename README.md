@@ -1,7 +1,7 @@
 # My Blog
 
 
-![Project Screenshot](./screenshot.png)
+![Project Screenshot](./public/demo.png)
 
 
 

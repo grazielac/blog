@@ -27,6 +27,7 @@ export default function BlogPost() {
   return (
     <>
      <HomeButton />
+     
     <div className="max-w-3xl mx-auto p-8">
       <h1 className={`${cormorant.className} text-4xl font-bold mb-4`}>
         {post.title}
